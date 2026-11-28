@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://tenaxlabs.ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tenax-labs-ai/.github/main/assets/tenax-logo-white.svg" />
+      <img src="https://raw.githubusercontent.com/tenax-labs-ai/.github/main/assets/tenax-logo.svg" width="240" alt="Tenax" />
+    </picture>
+  </a>
+</p>
+
 <h1 align="center">Never let a case go cold</h1>
 
 <p align="center">
