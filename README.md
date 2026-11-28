@@ -1,2 +1,2 @@
 # .github
-LawCite organization profile
+Tenax organization profile
